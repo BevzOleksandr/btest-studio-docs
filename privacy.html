@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — BTest Studio</title>
+  <meta name="description" content="Privacy Policy and Google API Services User Data Policy (Limited Use) disclosure for BTest Studio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: var(--text); }
+    .brand:hover { text-decoration: none; }
+    .logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+    }
+    nav { display: flex; gap: 18px; font-size: 13.5px; font-weight: 600; flex-wrap: wrap; }
+    nav a { color: var(--muted); }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .doc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+    }
+    h1 { font-size: 28px; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 24px 0 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+    p, li { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-all;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: #f8fafc; color: var(--text); font-weight: 700; }
+    td { color: var(--muted); }
+    footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .footer-links { display: flex; gap: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <span class="logo">BT</span>
+        <span>BTest Studio</span>
+      </a>
+      <nav>
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html" class="active">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./index.html#support">Support</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last Updated: December 14, 2026 &middot; Effective Version: 1.0.0 (Google Workspace Marketplace Editor Add-on)</div>
+
+      <p>
+        BTest Studio ("we", "our", or "the Add-on") is a free Quality Assurance (QA) Test Management Add-on
+        for Google Sheets. We are committed to protecting your privacy and handling your Google Workspace
+        data transparently and securely.
+      </p>
+
+      <h2>1. Zero External Storage Architecture</h2>
+      <p>BTest Studio does <strong>not</strong> operate any external backend database, analytics server, or cloud storage.</p>
+      <ul>
+        <li>All test cases, test runs, milestones, bug reports, audit logs, and project configurations are stored <strong>exclusively inside your own Google Spreadsheet</strong> and its isolated Google Apps Script <code>DocumentProperties</code> / <code>DocumentCache</code>.</li>
+        <li>Your spreadsheet data is <strong>never</strong> transmitted to, stored on, or accessible by the developer of BTest Studio.</li>
+      </ul>
+
+      <h2>2. Google User Data &amp; OAuth Scopes Used</h2>
+      <p>BTest Studio requests only the minimum OAuth scopes strictly required to provide its QA management features:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>OAuth Scope</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code></td>
+            <td>Reads and writes test cases, test runs, milestones, roles, and settings <strong>only in the currently active Google Spreadsheet</strong> where you launch BTest Studio.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/drive.file</code></td>
+            <td>Saves PDF QA reports and test-case attachments <strong>only to files and folders created by BTest Studio</strong>. The Add-on cannot read or list your other Google Drive files.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/script.container.ui</code></td>
+            <td>Renders the BTest Studio workspace dialog and About window inside Google Sheets.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/script.external_request</code></td>
+            <td>Connects to external tools <strong>only when explicitly configured by your team</strong> (Jira REST API, Jenkins CI/CD, Google Chat webhooks) and calls Drive REST API v3 for <code>drive.file</code> uploads.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/script.send_mail</code></td>
+            <td>Sends optional email notifications, scheduled QA summary reports, and one-time verification codes when enabled by your team.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/script.scriptapp</code></td>
+            <td>Manages optional time-based triggers (daily QA reports, scheduled Jira sync) configured by your team and retrieves OAuth tokens for <code>drive.file</code> uploads.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/userinfo.email</code></td>
+            <td>Identifies the signed-in Google user's email address to enforce role-based access control (RBAC) and attribute test execution results in the audit log.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+      <p>
+        BTest Studio's use and transfer of information received from Google APIs to any other app will adhere
+        to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the <strong>Limited Use</strong> requirements:
+      </p>
+      <ul>
+        <li>We do <strong>not</strong> sell, rent, or transfer Google user data to third parties, data brokers, or advertising networks.</li>
+        <li>We do <strong>not</strong> use Google user data for targeted advertising, profiling, or training AI/ML models.</li>
+        <li>External network requests are initiated strictly to user-configured endpoints (such as your organization's Jira, Jenkins, or Google Chat webhook URLs).</li>
+      </ul>
+
+      <h2>4. Data Security &amp; Multi-Tenant Isolation</h2>
+      <ul>
+        <li><strong>Per-Spreadsheet Isolation:</strong> All runtime settings, integration credentials, and cache entries are strictly isolated per spreadsheet via <code>DocumentProperties</code>, <code>DocumentCache</code>, and <code>DocumentLock</code>. No data is shared across different spreadsheets or organizations.</li>
+        <li><strong>Credential Protection:</strong> Integration tokens and webhook URLs are encrypted at rest and masked before being returned to the client UI.</li>
+        <li><strong>SSRF &amp; Formula Injection Guards:</strong> Outbound HTTP URLs are validated against localhost/cloud metadata endpoints, and user-supplied spreadsheet values are sanitized against formula injection.</li>
+      </ul>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>Because all data lives directly inside your Google Spreadsheet and Google Drive:</p>
+      <ul>
+        <li>You retain 100% control over data retention and deletion.</li>
+        <li>Uninstalling the Add-on via Google Workspace Marketplace immediately revokes its access to your Google account.</li>
+        <li>Deleting the spreadsheet (or its <code>[System_Settings]</code> / QA tabs) permanently removes all stored data.</li>
+      </ul>
+
+      <h2>6. Contact &amp; Support</h2>
+      <p>
+        If you have questions about this Privacy Policy or how BTest Studio handles data, contact us at
+        <a href="mailto:your-support-email@gmail.com">your-support-email@gmail.com</a> or visit our
+        <a href="./index.html#support">Support section</a>.
+      </p>
+    </main>
+
+    <footer>
+      <div>&copy; 2025–2026 BTest Studio. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./index.html#support">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
