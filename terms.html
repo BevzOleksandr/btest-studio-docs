@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service — BTest Studio</title>
+  <meta name="description" content="Terms of Service for BTest Studio Google Sheets Editor Add-on.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: var(--text); }
+    .brand:hover { text-decoration: none; }
+    .logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+    }
+    nav { display: flex; gap: 18px; font-size: 13.5px; font-weight: 600; flex-wrap: wrap; }
+    nav a { color: var(--muted); }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .doc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+    }
+    h1 { font-size: 28px; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 24px 0 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+    p, li { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .footer-links { display: flex; gap: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <span class="logo">BT</span>
+        <span>BTest Studio</span>
+      </a>
+      <nav>
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html" class="active">Terms of Service</a>
+        <a href="./index.html#support">Support</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <h1>Terms of Service</h1>
+      <div class="meta">Last Updated: December 14, 2026 &middot; Effective Version: 1.0.0 (Google Workspace Marketplace Editor Add-on)</div>
+
+      <p>By installing or using <strong>BTest Studio</strong> ("the Add-on"), you agree to these Terms of Service.</p>
+
+      <h2>1. License &amp; Free Usage</h2>
+      <p>
+        BTest Studio is provided free of charge as a Google Sheets Editor Add-on for managing software testing
+        (test cases, test runs, milestones, bug reports, analytics, and optional CI/CD/Jira integrations).
+      </p>
+      <p>
+        You may use BTest Studio for personal, educational, or commercial QA workflows within your Google Workspace
+        or personal Google account.
+      </p>
+
+      <h2>2. User Responsibilities</h2>
+      <ul>
+        <li>You are responsible for the accuracy, legality, and backup of data stored in your Google Spreadsheets.</li>
+        <li>If you configure optional third-party integrations (Jira, Jenkins, Google Chat webhooks, email notifications), you are responsible for ensuring you have authorization to connect those services and comply with their respective terms.</li>
+        <li>Spreadsheet Owners are responsible for managing user access and roles (Admin, Team Lead, Tester, Viewer) within their spreadsheets.</li>
+      </ul>
+
+      <h2>3. Privacy &amp; Data Ownership</h2>
+      <p>
+        You retain full ownership of all data created or processed with BTest Studio. Please review our
+        <a href="./privacy.html">Privacy Policy</a> for details on Google OAuth scopes and data handling.
+      </p>
+
+      <h2>4. Service Availability &amp; Quotas</h2>
+      <p>
+        BTest Studio runs natively on Google Apps Script infrastructure and is subject to
+        <a href="https://developers.google.com/apps-script/guides/services/quotas" target="_blank" rel="noopener">Google Apps Script quotas and limitations</a>
+        (such as daily MailApp and UrlFetchApp quotas).
+      </p>
+
+      <h2>5. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        BTest Studio is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong>, without warranties of
+        any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement.
+        To the maximum extent permitted by law, the developer shall not be liable for any indirect, incidental, special,
+        consequential, or data-loss damages arising from use of the Add-on.
+      </p>
+
+      <h2>6. Changes to These Terms</h2>
+      <p>
+        We may update these Terms of Service from time to time. Continued use of BTest Studio after changes take
+        effect constitutes acceptance of the updated terms.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        For support or inquiries, contact us at
+        <a href="mailto:your-support-email@gmail.com">your-support-email@gmail.com</a> or via our
+        <a href="./index.html#support">Support page</a>.
+      </p>
+    </main>
+
+    <footer>
+      <div>&copy; 2025–2026 BTest Studio. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./index.html#support">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
